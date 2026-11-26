@@ -1,0 +1,9 @@
+# Batas bawah versi. Setelah instalasi berhasil, jalankan:
+#   python -m pip freeze > environment-freeze.txt
+# dan commit file tersebut agar versi yang dipakai tercatat.
+numpy>=1.26
+pandas>=2.0
+scipy>=1.11
+scikit-learn>=1.3
+matplotlib>=3.7
+jupyterlab>=4.0
