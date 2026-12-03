@@ -1,7 +1,7 @@
 # TTKI P5: Prediksi Ketidakhadiran Pasien (Medical Appointment No-Show)
 
 Proyek akhir Tata Tulis Karya Ilmiah (TTKI), Sarjana Terapan Teknik Informatika PENS, Semester 5.
-Kelompok: [XX] | Anggota: [Nama 1], [Nama 2]
+Anggota: Nadina Nur Fadhilah, Najwa Azzahra Putri
 
 ## Pertanyaan penelitian
 Apakah optimasi threshold dan kalibrasi probabilitas meningkatkan kualitas prioritisasi pasien
@@ -11,8 +11,9 @@ berisiko no-show pada kapasitas pengingat 10%?
 
 ## Status
 - [x] Kerangka repositori, kode audit, baseline, dan Skenario A, B, C
-- [x] Kode diuji dengan **data sintetis** (`python -m unittest discover -s tests`)
-- [ ] Belum dijalankan pada CSV Kaggle asli. Semua angka di paper harus berasal dari run pada data asli.
+- [x] Kode diuji dengan data sintetis (`python -m unittest discover -s tests`)
+- [x] Audit dan baseline sudah dijalankan pada CSV Kaggle asli (Minggu 2); hasil di `results/`
+- [ ] Skenario A, B, C dan evaluasi test (Minggu 3). Semua angka di paper harus berasal dari run pada data asli.
 
 ## Alur
 ```mermaid
