@@ -102,3 +102,14 @@ Taruh CSV Kaggle di `data/` (lihat `data/README.md`), lalu jalankan notebook ber
 
 ## Lisensi kode
 [Pilih lisensi, mis. MIT, lalu tambahkan file LICENSE]
+
+## Desain dibekukan
+Tanggal pembekuan: 3 Desember 2026.
+Desain berikut ditetapkan sebelum data test dievaluasi dan tidak diubah setelahnya.
+- Data: KaggleV2-May-2016.csv; setelah pembersihan 110.521 baris.
+- Split kronologis berdasarkan tanggal janji temu, 60/20/20: train 2016-04-29 s.d. 2016-05-20; validation 2016-05-24 s.d. 2016-06-01; test 2016-06-02 s.d. 2016-06-08.
+- Fitur: umur, lead_days, hari dan jam, jenis kelamin, beasiswa, hipertensi, diabetes, alkoholisme, handicap, SMS_received, neighbourhood. ID pasien dan ID janji tidak dipakai.
+- Model: Logistic Regression dan Random Forest (300 pohon), seed 42, tanpa class weighting.
+- Skenario A: threshold dituning di validation (memaksimalkan F1). Skenario B: kalibrasi Platt dan isotonic, dipelajari di validation. Skenario C: pilih 10% skor tertinggi.
+- Metrik utama: PR-AUC, precision@10%, recall@10%, Brier score, ECE.
+- Data test dievaluasi satu kali.
