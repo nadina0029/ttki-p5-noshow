@@ -1,0 +1,19 @@
+item,nilai
+jumlah_baris,110527
+jumlah_kolom_asli,14
+total_nilai_kosong,0
+duplikat_baris_penuh,0
+duplikat_tanpa_kolom_id,635
+appointment_id_duplikat,0
+pasien_unik,62299
+pasien_dengan_lebih_dari_1_janji,24379
+umur_negatif,1
+umur_di_atas_100,7
+lead_days_negatif,5
+tanggal_daftar_awal,2015-11-10 07:13:56
+tanggal_daftar_akhir,2016-06-08 20:07:23
+tanggal_janji_awal,2016-04-29 00:00:00
+tanggal_janji_akhir,2016-06-08 00:00:00
+jumlah_hari_janji_berbeda,27
+jumlah_no_show,22319
+proporsi_no_show,0.20193255946510807
