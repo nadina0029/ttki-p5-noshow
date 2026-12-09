@@ -113,3 +113,19 @@ Desain berikut ditetapkan sebelum data test dievaluasi dan tidak diubah setelahn
 - Skenario A: threshold dituning di validation (memaksimalkan F1). Skenario B: kalibrasi Platt dan isotonic, dipelajari di validation. Skenario C: pilih 10% skor tertinggi.
 - Metrik utama: PR-AUC, precision@10%, recall@10%, Brier score, ECE.
 - Data test dievaluasi satu kali.
+
+## Kontrol leakage
+Sudah diterapkan:
+- ID pasien dan ID janji tidak dipakai sebagai fitur.
+- Scaler dan encoder hanya di-fit pada data train (di dalam Pipeline).
+- Threshold dan kalibrator hanya dipelajari di data validation.
+- Split kronologis; data test dievaluasi satu kali.
+
+Keterbatasan yang diketahui (tidak diperbaiki, dilaporkan di paper):
+- Pasien yang sama (24.379 dari 62.299 pasien punya lebih dari satu janji temu) dapat muncul di train dan test.
+- 635 baris duplikat bila ID diabaikan tidak dibuang.
+- Proporsi no-show bergeser antar split (21,09%, 19,06%, 18,51%) dan setiap split hanya beberapa hari.
+
+## Log run test
+- Tanggal run test: 3 Desember 2026
+- Jumlah run test: 1
