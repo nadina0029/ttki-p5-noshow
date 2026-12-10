@@ -12,8 +12,9 @@ berisiko no-show pada kapasitas pengingat 10%?
 ## Status
 - [x] Kerangka repositori, kode audit, baseline, dan Skenario A, B, C
 - [x] Kode diuji dengan data sintetis (`python -m unittest discover -s tests`)
-- [x] Audit dan baseline sudah dijalankan pada CSV Kaggle asli (Minggu 2); hasil di `results/`
-- [ ] Skenario A, B, C dan evaluasi test (Minggu 3). Semua angka di paper harus berasal dari run pada data asli.
+- [x] Audit dan baseline dijalankan pada CSV Kaggle asli (Minggu 2); hasil di `results/`
+- [x] Skenario A, B, C dijalankan; validation di `metrics_validation.csv`, test di `metrics_test.csv` (Minggu 3)
+- [ ] Penulisan paper (Minggu 4)
 
 ## Alur
 ```mermaid
@@ -119,7 +120,7 @@ Sudah diterapkan:
 - ID pasien dan ID janji tidak dipakai sebagai fitur.
 - Scaler dan encoder hanya di-fit pada data train (di dalam Pipeline).
 - Threshold dan kalibrator hanya dipelajari di data validation.
-- Split kronologis; data test dievaluasi satu kali.
+- Split kronologis; data test dievaluasi satu kali untuk hasil akhir.
 
 Keterbatasan yang diketahui (tidak diperbaiki, dilaporkan di paper):
 - Pasien yang sama (24.379 dari 62.299 pasien punya lebih dari satu janji temu) dapat muncul di train dan test.
@@ -127,5 +128,7 @@ Keterbatasan yang diketahui (tidak diperbaiki, dilaporkan di paper):
 - Proporsi no-show bergeser antar split (21,09%, 19,06%, 18,51%) dan setiap split hanya beberapa hari.
 
 ## Log run test
-- Tanggal run test: 3 Desember 2026
-- Jumlah run test: 1
+- Tanggal run test pertama: 3 Desember 2026
+- Tanggal run ulang untuk membuat gambar kalibrasi test: 10 Desember 2026
+- Jumlah run test: 2
+- Catatan: Run ulang dilakukan hanya untuk membuat gambar kalibrasi test, tanpa mengubah kode, fitur, split, threshold, atau seed (42). Nilai di metrics_test.csv sama dengan run sebelumnya.
